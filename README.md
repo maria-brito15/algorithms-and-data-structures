@@ -8,7 +8,7 @@ Implementações de estudo de algoritmos e estruturas de dados em C, Java e Type
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-> **Status:** `trees/full_strict_binary_tree.c` e os dois arquivos `Tree234.c` usam funções antes de declará-las e não compilam no GCC 14 ou mais recente sem a opção `-fpermissive`.
+> **Status:** três arquivos em C usam funções antes de declará-las. Os dois `Tree234.c` só compilam no GCC 14 ou mais recente com a opção `-fpermissive`, e `trees/full_strict_binary_tree.c` ainda não compila.
 
 ## Conteúdo
 
