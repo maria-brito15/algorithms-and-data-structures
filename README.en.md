@@ -42,4 +42,4 @@ gcc -o quick_sort sorting/quick_sort.c
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
